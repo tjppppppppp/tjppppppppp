@@ -20,21 +20,21 @@ I'm also a co-founder of **EnviroTrap**, a student-led research initiative where
 
 <br>
 
-## 🚩 EnviroTrap Nexus
+## 🏆 EnviroTrap Nexus
 
-**A three-tier attribution engine that closes a real 87.4% data gap in a university's waste-tracking records, built for the IBM AI for Good Challenge.**
+**IBM AI for Good Challenge submission. A waste intelligence platform that closes a real 87.4% data gap in a university's waste-tracking records.**
 
 <a href="https://tjppppppppp.github.io/projects/envirotrap-nexus/">
 <img src="assets/envirotrap-nexus-dashboard.jpg" alt="EnviroTrap Nexus Waste Intelligence Dashboard, showing 79,533 total UIUC LoadMan records analyzed, 9,989 (12.6%) passing all quality gates with a building attribution, and the remaining 87.4% labeled with their verifiable reasons instead of hidden or guessed at." width="100%">
 </a>
 
-Of the 79,533 waste-pickup records UIUC's LoadMan truck-weight system has logged since 2019, only 9,989 (12.6%) can be tied to a specific building; the trucks' RFID readers degraded from an 88.3% detection peak (April 2021) to 0% (August 2022) and never recovered. Nexus's three-tier engine (RFID lookup → GPS nearest-centroid model, validated at 84.8% top-1 accuracy on a held-out test set → explicit abstain) exists to close that gap without ever inventing an attribution the data can't support.
+Of the 79,533 waste-pickup records UIUC's LoadMan truck-weight system has logged since 2019, only 9,989 (12.6%) can be tied to a specific building; the trucks' RFID readers degraded from an 88.3% detection peak (April 2021) to 0% (August 2022) and never recovered. Nexus's three-tier attribution engine (RFID lookup → GPS nearest-centroid model, validated at 84.8% top-1 accuracy on a held-out test set → explicit abstain) closes that gap without ever inventing an attribution the data can't support.
 
-**One verified engineering decision:** every statistic in the app carries a provenance label (`Verified`, `AI-Inferred`, `Simulated`, `Unknown`), and when a QA pass caught the contamination-rate tile reusing the `Verified` label for audit-sampled data instead of RFID-confirmed data, the fix was a new `Audited` tier, not a quiet relabel: see the [write-up](https://github.com/tjppppppppp/projects/blob/main/envirotrap-nexus/README.md#what-broke-and-what-changed) and the [commit](https://github.com/tjppppppppp/projects/commit/0476326).
+**One verified engineering decision:** Nexus explicitly separates Building-level findings (an identifiable source with real evidence), Route-level findings (a shared route where individual buildings can't be reliably separated), and Campus-level findings (aggregate trends only), and a route-level weight is never assigned to one building without supporting evidence. Built with teammate **Frida Viquez**, who led the campus map, educational storyboard, and UIUC design refresh.
 
 **Ask Nexus**, a deterministic Q&A module grounded in the real statistics (no LLM, no external calls), stays reachable from every view.
 
-🔗 [Live demo](https://tjppppppppp.github.io/projects/envirotrap-nexus/) · [Source](https://github.com/tjppppppppp/projects/tree/main/envirotrap-nexus) · [Full case study](https://github.com/tjppppppppp/projects/blob/main/envirotrap-nexus/README.md)
+🔗 [Live demo](https://tjppppppppp.github.io/projects/envirotrap-nexus/) · [Official presentation](https://canva.link/ss40dss05yba4jo) · [Source](https://github.com/tjppppppppp/projects/tree/main/envirotrap-nexus) · [Full case study](https://github.com/tjppppppppp/projects/blob/main/envirotrap-nexus/README.md)
 
 <br>
 
