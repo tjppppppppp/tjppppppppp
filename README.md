@@ -25,7 +25,7 @@ I'm also a co-founder of **EnviroTrap**, a student-led research initiative where
 **IBM AI for Good Challenge submission. A waste intelligence platform that closes a real 87.4% data gap in a university's waste-tracking records.**
 
 <a href="https://tjppppppppp.github.io/projects/envirotrap-nexus/">
-<img src="assets/envirotrap-nexus-dashboard.jpg" alt="EnviroTrap Nexus Waste Intelligence Dashboard, showing 79,533 total UIUC LoadMan records analyzed, 9,989 (12.6%) passing all quality gates with a building attribution, and the remaining 87.4% labeled with their verifiable reasons instead of hidden or guessed at." width="100%">
+<img src="assets/envirotrap-nexus-dashboard.jpg" alt="EnviroTrap Nexus home screen: an IBM AI for Good Challenge submission for UIUC, laying out the problem of fragmented campus waste data, the solution, and the Building, Route, and Campus levels of waste analysis." width="100%">
 </a>
 
 Of the 79,533 waste-pickup records UIUC's LoadMan truck-weight system has logged since 2019, only 9,989 (12.6%) can be tied to a specific building; the trucks' RFID readers degraded from an 88.3% detection peak (April 2021) to 0% (August 2022) and never recovered. Nexus's three-tier attribution engine (RFID lookup → GPS nearest-centroid model, validated at 84.8% top-1 accuracy on a held-out test set → explicit abstain) closes that gap without ever inventing an attribution the data can't support.
